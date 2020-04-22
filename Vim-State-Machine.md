@@ -1,0 +1,1 @@
+![](https://github.com/NakSeminar/Git-and-GitHub-Seminar/blob/master/sketches/Vim-State-Machine.jpg)
