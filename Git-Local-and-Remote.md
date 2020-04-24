@@ -1,0 +1,1 @@
+![](https://github.com/NakSeminar/Git-and-GitHub-Seminar/blob/master/sketches/Git-Local-Remote.jpg)
